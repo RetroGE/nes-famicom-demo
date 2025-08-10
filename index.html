@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NES & Famicom Cross-Region Games</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>NES & Famicom Cross-Region Games</h1>
+<input type="text" id="searchInput" placeholder="Search for a game..." onkeyup="searchTable()">
+</header>
+<main>
+<table id="gamesTable">
+<thead>
+<tr>
+<th onclick="sortTable(0)">Game Title</th>
+<th onclick="sortTable(1)">Famicom Code</th>
+<th onclick="sortTable(2)">Developer</th>
+<th onclick="sortTable(3)">Release Year (JP)</th>
+<th onclick="sortTable(4)">Release Year (US)</th>
+<th onclick="sortTable(5)">Release Year (PAL)</th>
+<th onclick="sortTable(6)">Confidence</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
